@@ -46,11 +46,11 @@ Structure `ROADMAP.md` and `PROGRESS.md` into **3 to 6 progressive stages**. Eve
   - **Chapter 2 "What & How at Minimal Scale"**: What does the raw wire format / data structure / minimal 20–30 line runnable code look like without heavy framework magic?
   - 1–2 authoritative primary readings (official docs, seminal engineering blog posts, or RFCs) with explicit reading focus.
   - 1–2 lightweight intuition-check questions as the pass gate (once answered by the user, always archive their verbatim answer, point-by-point critique, reference solution, and targeted remedial readings for any weak spots inside a collapsible `<details>` block at the bottom of that lecture file).
-- **`S<N>.1` — 1→10 Production Architecture Deep-Dive (生产级机制拆解)**:
-  - Why does the naive `0→1` toy implementation fail at scale in production (latency, caching, concurrency, consistency, security, failure recovery)?
-  - Core architectural trade-offs + 1–2 scenario analysis questions.
-- **`S<N>.2 .. S<N>.k` — Hands-on Micro-Labs & Capstone Integration (实验与实战合入)**:
-  - Build isolated minimal mechanism experiments in `<handbook>/labs/` first, then integrate validated patterns cleanly into `<capstone-project>/`, ending each stage with an Architecture Decision Record (ADR) & interview review step.
+- **`S<N>.1` — 1→10 Production Architecture Panorama & Routing Map (生产级架构全景沙盘 — 严禁讲粗考细/超纲偷跑)**:
+  - Serves as the **"forest map"** connecting `S<N>.0` to the upcoming `S<N>.2 .. S<N>.k` implementation modules: explain why the naive `0→1` toy implementation fails in production and how the stage's core architectural components divide responsibilities and hand off data.
+  - **Scope-Matched Questioning Rule (讲什么粒度、考什么粒度)**: Checkpoint questions at the end of `S<N>.1` **MUST strictly test macro failure diagnosis and module responsibility routing** (100% answerable from `S<N>.1`'s overview text alone). **NEVER** prematurely test low-level SQL predicates, algorithm internals, or code edge cases that haven't been taught yet and belong to `S<N>.2 .. S<N>.k`.
+- **`S<N>.2 .. S<N>.k` — Per-Module Deep-Dive, Hands-on Micro-Labs & Capstone Integration (专项深潜、实验与实战合入)**:
+  - Each implementation sub-step gets its own **Why-First** focused guide teaching concrete mechanisms, wire formats/SQL/algorithms, and edge cases thoroughly **before** asking detail-level verification questions, followed by isolated micro-labs in `<handbook>/labs/` and clean integration into `<capstone-project>/` (ending each stage with an ADR & interview review step).
 
 ---
 
